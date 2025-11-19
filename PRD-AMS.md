@@ -9,14 +9,14 @@
 - All filters must persist after page is reloaded.
 - Filters and pagination have to be added to the search query, even if the page is reloaded, the page is reloaded with the filter query.
 
-### 2. Admin-Only Assignment
+### 2. Admin & Instructor Only Assign Assignment
 
-**Description:** Only admins can assign assignments; instructors cannot self-assign.
+**Description:** Only admins and selected instructors can assign assignments:- instructors cannot self-assign.
 
 - Disable instructor self-assignment option.
 - Show instructor list based on selected team.
 - Allow admin to manage instructor holidays to avoid assignment during leave.
-- Admin can assign any assignment to any instructor.
+- Admin and selected instructors can assign any assignment to any instructor.
 - Instructor cannot assign themselves.
 - Assignment cannot be assigned to an instructor during holidays.
 
@@ -24,7 +24,7 @@
 
 **Description:** Track skipped, pending, and recheck assignments.
 
-- Add **Skip button** for instructors to mark a student assignment as skipped.
+- Add **Skip button** for instructors to mark a student assignment as skipped (optional if necessary then only instructor will mark as skipped).
 - Automatically remove skipped status if the student later submits the assignment.
 - Display counts for each instructor: **pending**, **checked**, and **recheck** assignments.
 
@@ -69,7 +69,7 @@
 ## Summary
 
 1. Filters and pagination persist on reload.
-2. Only admins can assign tasks; instructors cannot self-assign.
+2. Only admins and selected instructors can assign tasks; instructors cannot self-assign.
 3. Skip functionality works with automatic update on late submission.
 4. AI-based code check works via GitHub link + custom prompt field.
 5. Feedback supports text, video, and audio formats.
